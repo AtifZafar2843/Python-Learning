@@ -1,5 +1,21 @@
 # Challenge:
+# Take n students, each stored as [name, marks], into a list of lists. Then produce:
+# • The top 3 and bottom 3 students by marks
+# • Students above and below the class average
+# • The full leaderboard sorted from highest to lowest
 
+# Example:
+
+# Leaderboard:
+# 1. Neha    - 95
+# 2. Arjun   - 88
+# 3. Sara    - 76
+# ...
+# Class average: 79.5
+# Above average: Neha, Arjun
+# Below average: Sara, ...
+
+# Hint: sorted(students, key=lambda s: s[1], reverse=True) sorts by marks.
 
 # Solution:
 def generate_leaderboard(students: list[list]):
