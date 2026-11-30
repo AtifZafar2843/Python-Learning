@@ -1,5 +1,20 @@
 # Challenge:
+# Build a contact manager backed by a dictionary (name -> phone number). Offer a menu that loops until the user exits:
+# • Add a contact
+# • Search by name
+# • Delete a contact
+# • Show all contacts
 
+# Handle the "contact not found" case cleanly instead of crashing.
+
+# Example:
+# > add    Rahul 9876543210
+# > add    Priya 9123456780
+# > search Rahul   -> Rahul: 9876543210
+# > delete Priya   -> Deleted Priya
+# > show           -> Rahul: 9876543210
+
+# Hint: use .get() so a missing name returns None instead of raising a KeyError.
 
 # Solution:
 contacts = {
