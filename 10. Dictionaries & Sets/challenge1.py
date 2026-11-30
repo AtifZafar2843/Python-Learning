@@ -1,5 +1,6 @@
 # Challenge:
 # Build a contact manager backed by a dictionary (name -> phone number). Offer a menu that loops until the user exits:
+
 # • Add a contact
 # • Search by name
 # • Delete a contact
